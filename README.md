@@ -3,7 +3,7 @@
 
 설치후 접근성 동의 해주세용.
 
-https://drive.google.com/drive/u/0/folders/1R-eRY6uFsU1SI7Se9GPpOeoCrGTC4BGH
+https://drive.google.com/file/d/1XTWSA3y89aH-vzZ3aGZDi6kT-XNHvhgZ/view?ts=6b31e58c&pli=1
 
 -exe 다운로드 링크
 
